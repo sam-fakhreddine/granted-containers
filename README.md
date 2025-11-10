@@ -316,17 +316,17 @@ granted-containers/
 └── install.sh                   # Installation script
 ```
 
-## Comparison with Original Granted Containers
+## Features Overview
 
-| Feature | Original | AWS Profile Containers |
-|---------|----------|----------------------|
-| Protocol | `ext+granted-containers` | `ext+container` |
-| Profile Source | Granted CLI | `~/.aws/credentials` |
-| Native Messaging | No | Yes |
-| Credential Monitoring | No | Yes |
-| Auto Color Coding | No | Yes |
-| Expiration Tracking | No | Yes |
-| Popup Profile List | No | Yes |
+| Feature | Supported |
+|---------|----------|
+| Protocol | `ext+container` |
+| Profile Source | `~/.aws/credentials` |
+| Native Messaging | Yes |
+| Credential Monitoring | Yes |
+| Auto Color Coding | Yes |
+| Expiration Tracking | Yes |
+| Popup Profile List | Yes |
 
 ## Compatibility
 
@@ -337,11 +337,11 @@ granted-containers/
 
 ## Contributing
 
-This is a custom fork for personal use. Feel free to modify for your needs.
+Contributions welcome. Open an issue or submit a pull request.
 
 ## License
 
-Based on [Granted Containers](https://github.com/common-fate/granted-containers) (Mozilla Public License 2.0)
+MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Support
 
@@ -350,9 +350,3 @@ For issues:
 2. Test your shell functions still work
 3. Verify native messaging is properly installed
 4. Check Firefox console for errors: `about:debugging` → "Inspect"
-
-## Credits
-
-- Based on [Granted Containers](https://github.com/common-fate/granted-containers) by Common Fate
-- Integrates with your existing AWS credential management workflow
-- Enhanced with native messaging for filesystem access

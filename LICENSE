@@ -1,17 +1,6 @@
 MIT License
 
 Copyright (c) 2024 Sam Fakhreddine
-Copyright (c) 2019 Alexander Schwartzberg (Original Granted Containers)
-
-This software is a modified version of "Granted Containers" by Alexander Schwartzberg
-and Common Fate (https://github.com/common-fate/granted-containers).
-
-Modifications include:
-- Native messaging integration for reading AWS credentials file
-- Custom popup UI for AWS profile selection
-- Automatic environment-based color coding
-- Credential expiration monitoring
-- Protocol change from ext+granted-containers to ext+container
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -30,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Portions of this software are derived from Granted Containers
+Copyright (c) 2019 Alexander Schwartzberg
