@@ -1,8 +1,8 @@
 {
     "manifest_version": 2,
-    "name": "Granted Containers",
-    "description": "View multiple cloud accounts and regions in a single browser.",
-    "version": "1.1.2",
+    "name": "AWS Profile Containers",
+    "description": "Open AWS profiles from credentials file in separate containers.",
+    "version": "2.0.0",
     "browser_action": {
         "default_icon": "granted-icon.svg",
         "default_popup": "popup.html"
@@ -18,10 +18,15 @@
     },
     "protocol_handlers": [
         {
-            "protocol": "ext+granted-containers",
-            "name": "Open links in Granted Containers",
+            "protocol": "ext+container",
+            "name": "Open links in AWS Containers",
             "uriTemplate": "/opener.html#%s"
         }
     ],
-    "permissions": ["contextualIdentities", "cookies", "tabs", "storage"]
+    "permissions": ["contextualIdentities", "cookies", "tabs", "storage", "nativeMessaging"],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "aws-profile-containers@yourname.local"
+        }
+    }
 }

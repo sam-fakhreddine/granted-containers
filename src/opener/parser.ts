@@ -9,7 +9,7 @@ import {
     oneOfOrEmpty,
 } from "./validator";
 
-const customProtocolPrefix = "ext+granted-containers:";
+const customProtocolPrefix = "ext+container:";
 
 const allowedContainerColors = [
     "blue",
